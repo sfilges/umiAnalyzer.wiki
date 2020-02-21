@@ -9,13 +9,6 @@ Requirements
 - Installation from R using install_github requires the devtools package
 - Using the shiny app additionally requires tidyverse, shiny, shinyFiles, shinyWidgets, shinydashboard and DT
 
-Running the visualization app
-------------
-
-```r
-umiAnalyzer::runUmiVisualiser()
-```
-
 How to make your own umiExperiment object
 ---------------------
 
