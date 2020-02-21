@@ -1,8 +1,8 @@
 ## Installation instructions
 
-### Quick Start
+umiAnalyzer has been developed and tested using R 3.6. Using other versions of R may cause errors or unwanted functionality.
 
-Installation from R using devtools
+Quick start using devtools
 ------------
 
 In the R studio console, type:
@@ -11,7 +11,8 @@ In the R studio console, type:
 devtools::install_github("ozimand1as/umiAnalyzer")
 ```
 
-### Clone from GitHub
+Clone from GitHub
+------------
 
 ```
 git clone https://github.com/ozimand1as/umiAnalyzer
