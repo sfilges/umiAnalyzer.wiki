@@ -7,23 +7,13 @@ Requirements
 
 - R (>= 3.5.0), which can be downloaded and installed via The Comprehensive R Archive Network [CRAN](https://cran.r-project.org/).
 - Installation from R using install_github requires the devtools package
-- Using the shiny app requires tidyverse, shiny, shinyFiles, shinyWidgets, shinydashboard and DT
+- Using the shiny app additionally requires tidyverse, shiny, shinyFiles, shinyWidgets, shinydashboard and DT
 
 Running the visualization app
 ------------
 
 ```r
 umiAnalyzer::runUmiVisualiser()
-```
-
-
-Installation from R using devtools
-------------
-
-In the R studio console, type:
-
-```r
-devtools::install_github("ozimand1as/umiAnalyzer")
 ```
 
 How to make your own umiExperiment object
