@@ -5,7 +5,7 @@ umiAnalyzer has been developed and tested using R 4.1. Using other versions of R
 Install from CRAN
 ------------
 
-Once available on CRAN:
+Once available on [CRAN](https://cran.r-project.org/):
 
 ```r
 install.packages("umiAnalyzer")
