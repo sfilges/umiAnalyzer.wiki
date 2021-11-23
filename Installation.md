@@ -2,13 +2,27 @@
 
 umiAnalyzer has been developed and tested using R 4.1. Using other versions of R may cause errors or unwanted functionality.
 
-Quick start using devtools
+Install from CRAN
+------------
+
+Once available on CRAN:
+
+```r
+install.packages("umiAnalyzer")
+```
+
+Using devtools
 ------------
 
 In the R studio console, type:
 
 ```r
 devtools::install_github("sfilges/umiAnalyzer")
+```
+to get the current stable version or use the following for the latest development version:
+
+```r
+devtools::install_github("sfilges/umiAnalyzer", ref = "devel")
 ```
 
 Clone from GitHub
