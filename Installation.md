@@ -11,7 +11,7 @@ Once available on CRAN:
 install.packages("umiAnalyzer")
 ```
 
-Using (https://www.rdocumentation.org/packages/devtools/versions/2.4.2)[devtools]
+Using [devtools](https://www.rdocumentation.org/packages/devtools/versions/2.4.2)
 ------------
 
 In the R studio console, type:
